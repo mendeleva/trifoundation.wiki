@@ -1,1 +1,6 @@
-Welcome to the trifoundation wiki!
+FAQ
+
+1
+2
+3
+jngjbvnklvfw;fw
